@@ -57,7 +57,7 @@
     "embedme": "^1.22.0",
     "file-loader": "^6.2.0",
     "monaco-editor-webpack-plugin": "^3.0.1",
-    "postcss": "^8.2.8",
+    "postcss": "^8.5.26",
     "replace": "^1.2.1",
     "ts-node": "^10.4.0",
     "typescript": "^4.2.3"
